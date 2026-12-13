@@ -6,7 +6,7 @@
 // Database: XAMPP MySQL
 // ==========================================
 
-const API = "http://127.0.0.1:5000";
+const API = "https://hospital-management-system-1-ydps.onrender.com";
 
 // Run after HTML has loaded
 document.addEventListener("DOMContentLoaded", function () {
